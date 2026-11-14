@@ -1,0 +1,10 @@
+---
+pagetitle: "Chih-Sheng Chen, Ph.D. | Resume"
+lang: en
+format:
+  html: default
+  typst:
+    output-file: Chih-Sheng-Chen-Resume-EN.pdf
+---
+
+{{< include resume_en.md >}}

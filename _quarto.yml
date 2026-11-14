@@ -1,0 +1,44 @@
+# 履歷網站（Quarto）。內容來源是 cv.yml → resume_en.md / resume_zh.md，這裡只負責排版與發佈。
+#   預覽： quarto preview
+#   建置： quarto render   （輸出到 _site/，每頁同時產生 HTML 與 PDF）
+# 不掛 busuanzi：部落格的「本站總瀏覽/訪客」只算部落格（見站台規劃的決定）。
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - zh.qmd
+
+website:
+  title: "Chih-Sheng Chen"
+  page-navigation: false
+  search: false   # 只有兩頁，不需要站內搜尋
+  navbar:
+    left:
+      - text: English
+        href: index.qmd
+      - text: 中文
+        href: zh.qmd
+    right:
+      - text: "技術部落格"
+        href: https://bobondemon.github.io/
+      - icon: linkedin
+        href: https://www.linkedin.com/in/cs-chen/
+        aria-label: LinkedIn
+
+format:
+  html:
+    theme: cosmo
+    css: assets/cv.css
+    toc: false
+    title-block-style: none
+    link-external-newwindow: true
+  typst:
+    papersize: a4
+    margin:
+      x: 1.8cm
+      y: 1.6cm
+    fontsize: 10pt
+    include-in-header: assets/cv.typ
+    # PDF 的 CJK 字型：CI 的 ubuntu 由 workflow 安裝 Noto Sans CJK；本機沒裝時 Typst 會退回系統字型（會有警告）。
+    mainfont: "Noto Sans CJK TC"

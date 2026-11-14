@@ -1,0 +1,5 @@
+/* 履歷頁：單欄、窄版面，列印時不顯示導覽列 */
+.content { max-width: 52rem; margin-left: auto; margin-right: auto; }
+h1 { margin-bottom: .2rem; }
+h3 { margin-top: 1.4rem; }
+@media print { #quarto-header { display: none; } }

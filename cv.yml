@@ -1,0 +1,340 @@
+# Resume content data (bilingual). Generated from master/ facts on 2026-11-14.
+# Every text field is {en: ..., zh: ...}; dates are YYYY-MM or YYYY-MM-DD; end: present = ongoing.
+profile:
+  name:
+    en: Chih-Sheng Chen, Ph.D.
+    zh: 陳致生 (Chih-Sheng Chen), Ph.D.
+  title:
+    en: Manager | AI & Speech Processing Specialist
+    zh: 經理 | AI 語音與音訊處理專家
+  location:
+    en: Hsinchu, Taiwan
+    zh: 台灣新竹
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/cs-chen/
+  - label:
+      en: Technical Blog
+      zh: 技術部落格
+    url: https://bobondemon.github.io/
+  languages:
+    en: Chinese (native), English (professional working)
+    zh: 中文 (母語)、英文 (專業工作能力)
+summary:
+  en: Speech AI engineer and R&D manager with 14+ years of experience (since 2012), from fixed-point voice wake-up at MediaTek to leading an AI speech algorithm team at intelliGo. Together with a team of 5–6 Ph.D./M.S. engineers, we design, compress and deploy neural speech models (noise reduction, echo cancellation/suppression, beamforming, bandwidth extension) on our own AI chip under tight power and latency budgets. Our work runs in Nintendo Switch 2 GameChat, in Microsoft Teams (Open Office) certified boomless headsets, and in millions of other devices.
+  zh: 語音 AI 工程師與研發經理，14+ 年產業經驗 (自 2012 年起)——從聯發科的定點化語音喚醒，到在意騰科技 (intelliGo) 帶領 AI 語音演算法團隊。我與 5–6 位碩博士工程師組成的團隊，設計、壓縮並部署神經網路語音模型 (降噪、回音消除/抑制、波束成形、頻寬擴展) 到自研 AI 晶片，在嚴格的功耗與延遲限制下運作。成果落地於 Nintendo Switch 2 GameChat、通過 Microsoft Teams (Open Office) 認證的無吊桿耳機，以及數以百萬計的其他裝置。
+experience:
+- org:
+    en: intelliGo Technology Inc.
+    zh: 意騰科技 intelliGo Technology Inc.
+  location:
+    en: Hsinchu, Taiwan
+    zh: 新竹
+  start: 2019-08
+  end: present
+  roles:
+  - title:
+      en: Manager
+      zh: 經理 (Manager)
+    start: 2023-01
+    end: present
+    bullets:
+    - en: 'Lead the algorithm team (5–6 Ph.D./M.S. engineers) developing NN-based speech front-end and audio algorithms: noise reduction, AEC/AES (acoustic echo suppression), shotgun/bubble beamforming (2–5 mics), DoA/DoV/DoK, speaker diarization and bandwidth extension (BWE).'
+      zh: 帶領演算法團隊 (5–6 位碩博士)，開發 NN-based 語音前端與音訊演算法：降噪、AEC/AES (聲學回音抑制)、shotgun/bubble 波束成形 (2–5 顆麥克風)、DoA/DoV/DoK、語者日誌與頻寬擴展 (BWE)。
+    - en: 'Nintendo Switch 2 GameChat: led the team that developed the speech front-end models (NR, AEC, AES, far-field pickup) and deployed them on our own chip, achieving high audio quality at low power.'
+      zh: Nintendo Switch 2 GameChat：帶領團隊開發語音前端模型 (降噪、AEC、AES、遠場拾音)，並部署於自研晶片，在低功耗下達到高音質。
+    - en: 'Boomless headset: led the team that developed "bubble mic" AI beamforming — only 3 microphones are used for beamforming — which passed Microsoft Teams (Open Office) certification with pickup quality comparable to a boom mic.'
+      zh: 無吊桿耳機：帶領團隊開發「bubble mic」AI 波束成形——波束成形僅使用 3 顆麥克風——通過 Microsoft Teams (Open Office) 認證，收音品質媲美有吊桿麥克風。
+    - en: 'Laptops: our team developed "shotgun" 3-mic beamforming, using a third microphone to resolve the front/back mirror-pickup ambiguity of 2-mic screen arrays.'
+      zh: 筆電：團隊開發「shotgun」3 麥克風波束成形，以第 3 顆麥克風解決螢幕 2 麥克風陣列的前後鏡像收音問題。
+    - en: Led development of GAN-based bandwidth extension (BWE), deployed in a mass-produced mobile phone product.
+      zh: 帶領開發以 GAN 為基礎的頻寬擴展 (BWE)，並於手機產品量產。
+    - en: Accelerated OpenAI Whisper for streaming inference through quantization and pruning.
+      zh: 以量化與剪枝將 OpenAI Whisper 改為串流推論並加速。
+    - en: Technologies shipped in millions of devices across laptops, TWS earbuds, speakerphones and a game console.
+      zh: 技術量產於數以百萬計的裝置，涵蓋筆電、TWS 耳機、會議喇叭與遊戲主機。
+    - en: Work closely with the FW team to deploy algorithms on chip; plan the technology roadmap; recruit; turn Sales/Marketing customer feedback into technical goals; run regular AI paper and engineering reviews.
+      zh: 與 FW 團隊緊密合作把演算法部署上晶片；規劃技術 roadmap；招募人才；把 Sales/Marketing 的客戶回饋轉為技術目標；定期舉辦 AI 論文與工程 review。
+  - title:
+      en: Deputy Technical Manager
+      zh: 副理 (技術) Deputy Technical Manager
+    start: 2021-01
+    end: 2022-12
+    bullets:
+    - en: Led development of NN-based NR, AEC, beamforming and DoA; worked with the FW team on chip deployment; planned the roadmap; recruited talent.
+      zh: 帶領開發 NN-based 降噪、AEC、波束成形與 DoA；與 FW 團隊合作晶片部署；規劃 roadmap；招募人才。
+  - title:
+      en: Staff Engineer
+      zh: 資深工程師 (Staff Engineer)
+    start: 2019-08
+    end: 2020-12
+    bullets:
+    - en: 'Built a very low-MIPS/memory ASR and command-recognition system: acoustic-model training and quantization, a decoding graph with user-defined command grammar, and a fixed-point decoder deployed on the company''s AI chip. Tracked the latest ASR research and the voice-UI roadmap.'
+      zh: 打造極低 MIPS/記憶體的 ASR 與指令辨識系統：聲學模型訓練與量化、支援使用者自訂指令文法的解碼圖，以及部署於公司 AI 晶片的定點化 decoder。同時追蹤最新 ASR 研究與語音 UI roadmap。
+- org:
+    en: Lenovo Research (AI Lab)
+    zh: 聯想研究院 Lenovo Research (AI Lab)
+  location:
+    en: Beijing, China
+    zh: 中國北京
+  start: 2017-08
+  end: 2019-07
+  roles:
+  - title:
+      en: Researcher
+      zh: 研究員 (Researcher)
+    start: 2017-08
+    end: 2019-07
+    bullets:
+    - en: Developed a deep-learning keyword trigger combined with speaker verification.
+      zh: 以深度學習開發關鍵字喚醒 (trigger) 並結合聲紋驗證。
+    - en: Implemented acoustic echo cancellation and beamforming to make the trigger and cloud ASR more robust in noise.
+      zh: 實作聲學回音消除與波束成形，提升 trigger 與雲端 ASR 在雜訊下的穩健度。
+    - en: Co-inventor of three Chinese patents from this period (see Patents).
+      zh: 此期間為三件中國專利的共同發明人 (見專利)。
+- org:
+    en: MediaTek
+    zh: 聯發科技 MediaTek
+  location:
+    en: Hsinchu, Taiwan
+    zh: 新竹
+  start: 2013-09
+  end: 2017-07
+  roles:
+  - title:
+      en: Senior R&D Engineer
+      zh: 資深研發工程師 (Senior R&D Engineer)
+    start: 2013-09
+    end: 2017-07
+    bullets:
+    - en: Played a key role in building a very low-MIPS, low-memory voice wake-up system from scratch, deployed on several MediaTek chips including Helio X20/X25 and adopted by the Meizu Pro 6 smartphone.
+      zh: 在從零打造極低 MIPS、低記憶體語音喚醒系統中扮演關鍵角色，已應用於多款聯發科晶片 (含 Helio X20/X25)，並獲魅族 Pro 6 手機採用。
+    - en: Designed and implemented the wake-up algorithm (training and decoding) with fixed-point optimization, integrated with CM4 and HAL.
+      zh: 設計並實作語音喚醒演算法 (訓練與解碼)，含定點化最佳化，並整合 CM4 與 HAL。
+    - en: Trained acoustic models with Kaldi and built HMM/DNN toolchains.
+      zh: 以 Kaldi 訓練聲學模型，並建置 HMM/DNN 工具鏈。
+    - en: Worked on ML projects such as ultrasound gesture recognition, dynamic-programming pronunciation decoding and audio event detection (e.g., baby-crying detection).
+      zh: 參與多項 ML 專案：超音波手勢辨識、以動態規劃做發音解碼、音訊事件偵測 (如嬰兒哭聲偵測)。
+    - en: Automated and optimized the performance-testing flow (C++, bash/perl); applied ML and dimensionality reduction to classify and visualize problems.
+      zh: 以 C++、bash/perl 自動化並優化效能測試流程；應用 ML 與降維方法進行問題分類與視覺化。
+    - en: Co-inventor of a U.S. patent on low-latency keyword spotting (see Patents).
+      zh: 低延遲關鍵字偵測美國專利的共同發明人 (見專利)。
+- org:
+    en: Altek Corporation
+    zh: 華晶科技 Altek Corporation
+  location:
+    en: Hsinchu, Taiwan
+    zh: 新竹
+  start: 2012-09
+  end: 2013-08
+  roles:
+  - title:
+      en: R&D Engineer
+      zh: 研發工程師 (R&D Engineer)
+    start: 2012-09
+    end: 2013-08
+    bullets:
+    - en: Developed low-MIPS fixed-point LPC feature extraction (Levinson–Durbin recursion) and a fixed-point single-channel noise-reduction method.
+      zh: 開發低 MIPS 的定點化 LPC 特徵擷取 (Levinson–Durbin 遞迴) 與定點化單通道降噪方法。
+skills:
+- group:
+    en: Audio & speech AI
+    zh: 音訊與語音 AI
+  items:
+    en: Noise reduction · AEC / AES · Beamforming (NN-based 2–5 mics; DS/LCMV/MVDR/CGMM-MVDR) · Direction of voice/keyword (DoV/DoK) · Speaker diarization and verification · Bandwidth extension (GAN) · ASR (Kaldi, WeNet, Whisper) · Keyword spotting (familiar)
+    zh: 降噪 · AEC / AES · 波束成形 (NN-based 2–5 顆麥克風；DS/LCMV/MVDR/CGMM-MVDR) · 語音/關鍵字方向偵測 (DoV/DoK) · 語者日誌與驗證 · 頻寬擴展 (GAN) · ASR (Kaldi、WeNet、Whisper) · 關鍵字偵測 (熟悉)
+- group:
+    en: Model compression & deployment
+    zh: 模型壓縮與部署
+  items:
+    en: PTQ (AIMET, OBQ, OCTAV, GPTQ, AWQ, SmoothQuant) · QAT (LSQ+, EWGS, MAD, OCTAV) · Pruning (Movement, L0 regularization, LoRAPrune) · Streaming-graph conversion with OP fusion · NAS (studied through reading and small-scale experiments)
+    zh: PTQ (AIMET、OBQ、OCTAV、GPTQ、AWQ、SmoothQuant) · QAT (LSQ+、EWGS、MAD、OCTAV) · 剪枝 (Movement、L0 regularization、LoRAPrune) · 串流化 (計算圖轉換與 OP fusion) · NAS (文獻研讀與小規模實驗)
+- group:
+    en: Training & generative models
+    zh: 訓練與生成式模型
+  items:
+    en: SWA and SAM for training stability (validated on production models) · GAN (production, via bandwidth extension) · Transformer · Diffusion and flow matching (self-study, see blog)
+    zh: SWA 與 SAM 提升訓練穩定性 (已在量產模型驗證) · GAN (經頻寬擴展量產) · Transformer · Diffusion 與 Flow Matching (自學，見部落格)
+- group:
+    en: Tools
+    zh: 工具
+  items:
+    en: Python · PyTorch · PyTorch Lightning + Hydra · C/C++ (basic) · Kaldi · git
+    zh: Python · PyTorch · PyTorch Lightning + Hydra · C/C++ (基礎) · Kaldi · git
+- group:
+    en: Leadership
+    zh: 管理
+  items:
+    en: Managing 5–6 Ph.D./M.S. engineers · cross-team projects (8–9 people) · technology roadmap · hiring · working with Sales/Marketing and FW teams · 0→1 concept to 1→100 mass production
+    zh: 管理 5–6 位碩博士工程師 · 跨團隊專案 (8–9 人) · 技術 roadmap · 招募 · 與 Sales/Marketing 及 FW 團隊協作 · 從 0→1 概念到 1→100 量產
+education:
+- degree:
+    en: Ph.D., Computer Science
+    zh: 博士，資訊工程
+  school:
+    en: National Tsing Hua University (NTHU)
+    zh: 國立清華大學 (NTHU)
+  period: 2005–2011
+  note:
+    en: 'Multimedia Information Retrieval Lab; advisor: Prof. Jyh-Shing Roger Jang'
+    zh: 多媒體資訊檢索實驗室；指導教授：張智星 (Jyh-Shing Roger Jang)
+- degree:
+    en: Visiting Scholar, School of ECE (CSIP)
+    zh: 訪問學者，電機與計算機工程學院 (CSIP)
+  school:
+    en: Georgia Institute of Technology
+    zh: 喬治亞理工學院 (Georgia Tech)
+  period: 2010–2011
+  note:
+    en: Supervised by Prof. Chin-Hui Lee
+    zh: 指導教授：Chin-Hui Lee
+- degree:
+    en: B.S. & M.S., Computer & Information Science
+    zh: 學士與碩士，資訊科學
+  school:
+    en: National Chiao Tung University (NCTU)
+    zh: 國立交通大學 (NCTU)
+  period: M.S. 2003–2005
+  note:
+    en: M.S. at the Automatic Information Processing Lab
+    zh: 碩士就讀自動資訊處理實驗室
+courses:
+  en: 'Self-directed online learning: Bayesian Methods for ML, Stochastic Processes, GANs, NLP, Differential Equations, Vector Calculus, Numerical Methods, Fundamentals of RL (Coursera); Self-Driving Car Nanodegree (Udacity); ACDL 2025 ML summer school.'
+  zh: 持續線上自學：Bayesian Methods for ML、Stochastic Processes、GANs、NLP、Differential Equations、Vector Calculus、Numerical Methods、Fundamentals of RL (Coursera)；Self-Driving Car Nanodegree (Udacity)；ACDL 2025 ML summer school。
+publications:
+- title: 'Personalized Lightweight Text-to-Speech: Voice Cloning with Adaptive Structured Pruning'
+  venue: ICASSP
+  year: 2023
+  authors: Sung-Feng Huang, Chia-ping Chen, Zhi-Sheng Chen, Yu-Pao Tsai, Hung-yi Lee
+  url: https://arxiv.org/abs/2303.11816
+- title: On the Efficiency of Integrating Self-supervised Learning and Meta-learning for User-defined Few-shot Keyword Spotting
+  venue: IEEE SLT
+  year: 2022
+  authors: Wei-Tsung Kao, Yuan-Kuei Wu, Chia-Ping Chen, Zhi-Sheng Chen, Yu-Pao Tsai, Hung-Yi Lee
+  url: https://arxiv.org/abs/2204.00352
+- title: A Kernel Framework for Content-Based Artist Recommendation System in Music
+  venue: IEEE Transactions on Multimedia
+  year: 2011
+  authors: Zhi-Sheng Chen, Jyh-Shing Roger Jang, Chin-Hui Lee
+  url: https://ieeexplore.ieee.org/document/6004833/
+- title: Combining Visual and Acoustic Features for Music Genre Classification
+  venue: ICMLA
+  year: 2011
+  authors: M. Wu, Z. Chen, J. R. Jang, J. Ren, Y. Li, C. Lu
+  url: https://ieeexplore.ieee.org/document/6147660
+- title: On the Use of Sequential Patterns Mining as Temporal Features for Music Genre Classification
+  venue: ICASSP
+  year: 2010
+  authors: Jia-Min Ren, Zhi-Sheng Chen
+  url: https://ieeexplore.ieee.org/document/5495955
+- title: On the Use of Anti-Word Models for Audio Music Annotation and Retrieval
+  venue: IEEE Transactions on Audio, Speech, and Language Processing
+  year: 2009
+  authors: Zhi-Sheng Chen, Jyh-Shing Roger Jang
+  url: https://ieeexplore.ieee.org/document/4912307
+patents_note:
+  en: Co-inventor on all patents below. Issue dates are grant/publication dates.
+  zh: 以下專利皆為共同發明人。日期為核發/公告日。
+patents:
+- office: US
+  number: US 12143782 B2
+  title:
+    en: Microphone system
+    zh: 麥克風系統
+  issued: '2024-11-12'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/US12143782B2/en
+- office: US
+  number: US 12219329 B2
+  title:
+    en: Beamforming method and microphone system in boomless headset
+    zh: 適用於無吊桿耳機的波束成形方法與麥克風系統
+  issued: '2025-02-04'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/US12219329B2/en
+- office: US
+  number: US 12231844 B2
+  title:
+    en: Microphone system and beamforming method
+    zh: 麥克風系統及波束成形方法
+  issued: '2025-02-18'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/US12231844B2/en
+- office: US
+  number: US 12256202 B2
+  title:
+    en: Stereo enhancement system and stereo enhancement method
+    zh: 立體聲增強系統及立體聲增強方法
+  issued: '2025-03-18'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/US12256202B2/en
+- office: TW
+  number: TWI831513 B
+  title:
+    en: Beamforming method and microphone system in boomless headset
+    zh: 適用於無吊桿的頭戴式耳機之麥克風系統及波束成形方法
+  issued: '2024-02-01'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/TWI831513B/en
+- office: TW
+  number: TWI835246 B
+  title:
+    en: Microphone system and beamforming method
+    zh: 麥克風系統及波束成形方法
+  issued: '2024-03-11'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/TWI835246B/en
+- office: TW
+  number: TWI861569 B
+  title:
+    en: Microphone system
+    zh: 麥克風系統
+  issued: '2024-11-11'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/TWI861569B/en
+- office: TW
+  number: TWI870681 B
+  title:
+    en: Stereo enhancement system and stereo enhancement method
+    zh: 立體聲增強系統及立體聲增強方法
+  issued: '2025-01-21'
+  assignee: Intelligo Technology Inc.
+  url: https://patents.google.com/patent/TWI870681B/en
+- office: CN
+  number: CN 108986815 B
+  title:
+    en: Voice control method and device and electronic equipment
+    zh: 语音控制方法、装置及电子设备
+  issued: '2021-11-16'
+  assignee: Lenovo (Beijing)
+  url: https://patents.google.com/patent/CN108986815B/en
+- office: CN
+  number: CN 110334240 B
+  title:
+    en: Information processing method and system, first device and second device
+    zh: Information processing method and system, first device and second device
+  issued: '2021-10-22'
+  assignee: Lenovo (Beijing)
+  url: https://patents.google.com/patent/CN110334240B/en
+- office: CN
+  number: CN 109978145 B
+  title:
+    en: Processing method and device
+    zh: Processing method and device
+  issued: '2021-09-14'
+  assignee: Lenovo (Beijing)
+  url: https://patents.google.com/patent/CN109978145B/en
+- office: US
+  number: US 10032449 B2
+  title:
+    en: Keyword spotting system for achieving low-latency keyword recognition by using multiple dynamic programming tables reset at different frames of acoustic data input and related keyword spotting method
+    zh: Keyword spotting system for achieving low-latency keyword recognition by using multiple dynamic programming tables reset at different frames of acoustic data input and related keyword spotting method
+  issued: '2018-07-24'
+  assignee: MediaTek Inc.
+  url: https://patents.google.com/patent/US10032449B2/en
+interests:
+  en: Beyond speech at work, my research interests include model compression, LLM inference acceleration, reinforcement learning and generative models.
+  zh: '除了工作上的語音領域之外，有興趣的研究包含: 模型壓縮、LLM 推論加速、強化學習、和生成模型。'
+writing:
+  en: I also keep a technical blog (100+ posts) on quantization, pruning and generative models (diffusion, flow matching), with the underlying math in stochastic processes, Bayesian methods and optimal transport.
+  zh: 同時持續經營技術部落格 (100+ 篇)，主題涵蓋量化、剪枝與生成式模型 (Diffusion、Flow Matching)，以及背後的隨機過程、貝氏方法與最優傳輸等數學。

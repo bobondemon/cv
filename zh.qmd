@@ -1,0 +1,10 @@
+---
+pagetitle: "陳致生 | 履歷"
+lang: zh-TW
+format:
+  html: default
+  typst:
+    output-file: Chih-Sheng-Chen-Resume-ZH.pdf
+---
+
+{{< include resume_zh.md >}}

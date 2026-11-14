@@ -1,0 +1,46 @@
+# 建置 Quarto 履歷網站並發佈到 GitHub Pages（https://bobondemon.github.io/cv/）。
+# 第一次使用前：repo 的 Settings → Pages → Build and deployment → Source 選「GitHub Actions」。
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: quarto-dev/quarto-actions/setup@v2   # 內含 Typst，不需另裝
+
+      - name: Install CJK fonts for the PDF
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+
+      - run: quarto render
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
