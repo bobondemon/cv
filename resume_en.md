@@ -59,9 +59,13 @@ I also keep a technical blog (100+ posts) on quantization, pruning and generativ
 
 - Developed low-MIPS fixed-point LPC feature extraction (Levinson–Durbin recursion) and a fixed-point single-channel noise-reduction method.
 
+## Open-source projects (personal)
+- **[STEP](https://github.com/bobondemon/Streamization)** — Open-source (MIT) PyTorch tool that converts offline sequence models into stateful streaming ones whose output matches offline for any chunking (up to floating-point rounding), or names the node that prevents it. Includes a bilingual online book.
+- **[PT2E Quantization & Deployment Course](https://github.com/bobondemon/pt2e_quantize_and_deploy)** — Open-source, bilingual hands-on course on int8 quantization (PTQ/QAT) and edge deployment with ExecuTorch/XNNPACK, ONNX Runtime and a custom quantizer.
+
 ## Skills
 - **Audio & speech AI:** Noise reduction · AEC / AES · Beamforming (NN-based 2–5 mics; DS/LCMV/MVDR/CGMM-MVDR) · Direction of voice/keyword (DoV/DoK) · Speaker diarization and verification · Bandwidth extension · ASR (Kaldi, WeNet, Whisper) · Keyword spotting
-- **Model compression & deployment:** PTQ (AIMET, OBQ, OCTAV, GPTQ, AWQ, SmoothQuant) · QAT (LSQ+, EWGS, MAD, OCTAV) · Pruning (Movement, L0 regularization, LoRAPrune) · Streaming-graph conversion with OP fusion · NAS
+- **Model compression & deployment:** PTQ (AIMET, OBQ, OCTAV, GPTQ, AWQ, SmoothQuant) · QAT (LSQ+, EWGS, MAD, OCTAV) · Pruning (Movement, L0 regularization, LoRAPrune) · Streaming-graph conversion with OP fusion · NAS (studied through reading and small-scale experiments)
 - **Training & generative models:** SWA and SAM for training stability· GAN · Transformer · Diffusion and flow matching
 - **Tools:** Python · PyTorch · PyTorch Lightning + Hydra · C/C++ (basic) · Kaldi · git
 - **Leadership:** Managing 5–6 Ph.D./M.S. engineers · cross-team projects (8–9 people) · technology roadmap · hiring · working with Sales/Marketing and FW teams · 0→1 concept to 1→100 mass production

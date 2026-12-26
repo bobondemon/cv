@@ -1,4 +1,4 @@
-# Resume content data (bilingual). Generated from master/ facts on 2026-11-14.
+# Resume content data (bilingual). Generated from master/ facts on 2026-11-14; projects added 2026-12-26.
 # Every text field is {en: ..., zh: ...}; dates are YYYY-MM or YYYY-MM-DD; end: present = ongoing.
 profile:
   name:
@@ -136,6 +136,21 @@ experience:
     bullets:
     - en: Developed low-MIPS fixed-point LPC feature extraction (Levinson–Durbin recursion) and a fixed-point single-channel noise-reduction method.
       zh: 開發低 MIPS 的定點化 LPC 特徵擷取 (Levinson–Durbin 遞迴) 與定點化單通道降噪方法。
+projects:
+- name:
+    en: "STEP"
+    zh: "STEP"
+  url: https://github.com/bobondemon/Streamization
+  description:
+    en: "open-source (MIT) PyTorch tool that converts offline sequence models into stateful streaming ones whose output matches offline for any chunking (up to floating-point rounding), or names the node that prevents it. Includes a bilingual online book."
+    zh: "開源 (MIT) PyTorch 工具，將離線序列模型轉為串流版本，任意切分下輸出與離線版一致 (容許浮點捨入誤差)；無法串流時指出原因節點。附中英雙語線上教材。"
+- name:
+    en: "PT2E Quantization & Deployment Course"
+    zh: "PT2E 量化與部署教材"
+  url: https://github.com/bobondemon/pt2e_quantize_and_deploy
+  description:
+    en: "open-source, bilingual hands-on course on int8 quantization (PTQ/QAT) and edge deployment with ExecuTorch/XNNPACK, ONNX Runtime and a custom quantizer."
+    zh: "開源雙語實作教材：int8 量化 (PTQ/QAT) 與邊緣部署 (ExecuTorch/XNNPACK、ONNX Runtime、自訂 Quantizer)。"
 skills:
 - group:
     en: Audio & speech AI

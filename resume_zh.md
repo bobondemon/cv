@@ -59,9 +59,13 @@
 
 - 開發低 MIPS 的定點化 LPC 特徵擷取 (Levinson–Durbin 遞迴) 與定點化單通道降噪方法。
 
+## 開源專案 (個人)
+- **[STEP](https://github.com/bobondemon/Streamization)**：開源 (MIT) PyTorch 工具，將離線序列模型轉為串流版本，任意切分下輸出與離線版一致 (容許浮點捨入誤差)；無法串流時指出原因節點。附中英雙語線上教材。
+- **[PT2E 量化與部署教材](https://github.com/bobondemon/pt2e_quantize_and_deploy)**：開源雙語實作教材：int8 量化 (PTQ/QAT) 與邊緣部署 (ExecuTorch/XNNPACK、ONNX Runtime、自訂 Quantizer)。
+
 ## 技能
 - **音訊與語音 AI：** 降噪 · AEC / AES · 波束成形 (NN-based 2–5 顆麥克風；DS/LCMV/MVDR/CGMM-MVDR) · 語音/關鍵字方向偵測 (DoV/DoK) · 語者日誌與驗證 · 頻寬擴展 · ASR (Kaldi、WeNet、Whisper) · 關鍵字偵測
-- **模型壓縮與部署：** PTQ (AIMET、OBQ、OCTAV、GPTQ、AWQ、SmoothQuant) · QAT (LSQ+、EWGS、MAD、OCTAV) · 剪枝 (Movement、L0 regularization、LoRAPrune) · 串流化 (計算圖轉換與 OP fusion) · NAS
+- **模型壓縮與部署：** PTQ (AIMET、OBQ、OCTAV、GPTQ、AWQ、SmoothQuant) · QAT (LSQ+、EWGS、MAD、OCTAV) · 剪枝 (Movement、L0 regularization、LoRAPrune) · 串流化 (計算圖轉換與 OP fusion) · NAS (文獻研讀與小規模實驗)
 - **訓練與生成式模型：** SWA 與 SAM 提升訓練穩定性 · GAN · Transformer · Diffusion 與 Flow Matching
 - **工具：** Python · PyTorch · PyTorch Lightning + Hydra · C/C++ (基礎) · Kaldi · git
 - **管理：** 管理 5–6 位碩博士工程師 · 跨團隊專案 (8–9 人) · 技術 roadmap · 招募 · 與 Sales/Marketing 及 FW 團隊協作 · 從 0→1 概念到 1→100 量產
